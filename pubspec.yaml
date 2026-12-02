@@ -1,17 +1,17 @@
 name: versificator
 description: Checks a Flutter app's version against Firestore and tells it whether an update is required or recommended.
-version: 1.0.4
+version: 2.0.0
 repository: https://github.com/kamora/versificator
 
 environment:
-  sdk: ">=3.8.0 <4.0.0"
-  flutter: ">=3.24.0"
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  cloud_firestore: ^6.0.2
-  firebase_auth: ^6.1.0
+  cloud_firestore: ^7.2.0
+  firebase_auth: ^7.1.0
   package_info_plus: ^10.2.2
   shared_preferences: ^2.1.1
 
